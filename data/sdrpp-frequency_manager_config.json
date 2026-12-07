@@ -1,0 +1,50 @@
+{
+    "bookmarkDisplayMode": 1,
+    "lists": {
+        "General": {
+            "bookmarks": {},
+            "showOnWaterfall": true
+        },
+        "SBJR": {
+            "bookmarks": {
+                "TORRE 118.400": {
+                    "bandwidth": 10000.0,
+                    "frequency": 118400000.0,
+                    "mode": 2
+                },
+                "GND 121.600": {
+                    "bandwidth": 10000.0,
+                    "frequency": 121600000.0,
+                    "mode": 2
+                },
+                "PRAIA 123.625": {
+                    "bandwidth": 10000.0,
+                    "frequency": 123625000.0,
+                    "mode": 2
+                },
+                "RIO 1 133.300": {
+                    "bandwidth": 10000.0,
+                    "frequency": 133300000.0,
+                    "mode": 2
+                },
+                "RIO 2 126.200": {
+                    "bandwidth": 10000.0,
+                    "frequency": 126200000.0,
+                    "mode": 2
+                },
+                "RIO 3 126.200": {
+                    "bandwidth": 10000.0,
+                    "frequency": 126200000.0,
+                    "mode": 2
+                },
+                "CENTRO 133.500": {
+                    "bandwidth": 10000.0,
+                    "frequency": 133500000.0,
+                    "mode": 2
+                }
+            },
+            "showOnWaterfall": true
+        }
+    },
+    "selectedList": "SBJR"
+}

@@ -1,0 +1,12 @@
+# Tag name            ;  color
+SBJR                 ; #00ff00
+Airband              ; #00bfff
+
+# Frequency   ; Name                     ; Modulation          ; Bandwidth ; Tags
+118400000    ; TORRE 118.400            ; AM                  ;     10000 ; SBJR,Airband
+121600000    ; GND 121.600              ; AM                  ;     10000 ; SBJR,Airband
+123625000    ; PRAIA 123.625            ; AM                  ;     10000 ; SBJR,Airband
+133300000    ; RIO 1 133.300            ; AM                  ;     10000 ; SBJR,Airband
+126200000    ; RIO 2 126.200            ; AM                  ;     10000 ; SBJR,Airband
+126200000    ; RIO 3 126.200            ; AM                  ;     10000 ; SBJR,Airband
+133500000    ; CENTRO 133.500           ; AM                  ;     10000 ; SBJR,Airband
